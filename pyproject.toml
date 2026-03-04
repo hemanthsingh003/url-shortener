@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "url-shortener-cli"
+version = "1.0.0"
+description = "A simple CLI tool to shorten URLs and generate QR codes"
+authors = [{name = "Hemanth"}]
+requires-python = ">=3.6"
+dependencies = ["qrcode", "pillow"]
+
+[project.scripts]
+url = "shorten:main"
